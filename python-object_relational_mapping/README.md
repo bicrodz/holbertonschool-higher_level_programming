@@ -8,3 +8,4 @@
 - `model_state.py`: State class mapped to the states table with SQLAlchemy declarative_base.
 - `7-model_state_fetch_all.py`: list all State objects with SQLAlchemy, sorted by id.
 - `8-model_state_fetch_first.py`: print the first State by id with .first(), or Nothing if empty.
+- `9-model_state_filter_a.py`: list states whose name contains the letter a, using filter + like.
