@@ -13,3 +13,5 @@
 - `11-model_state_insert.py`: add the State Louisiana with session.add + commit and print its id.
 - `12-model_state_update_id_2.py`: rename the State with id 2 to New Mexico.
 - `13-model_state_delete_a.py`: delete all states whose name contains the letter a.
+- `model_city.py`: City class mapped to the cities table with a foreign key to states.id.
+- `14-model_city_fetch_by_state.py`: print all cities with their state name, sorted by city id.
