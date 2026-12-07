@@ -7,3 +7,4 @@
 - `5-filter_cities.py`: list cities of a given state (JOIN + parameterized query), comma separated.
 - `model_state.py`: State class mapped to the states table with SQLAlchemy declarative_base.
 - `7-model_state_fetch_all.py`: list all State objects with SQLAlchemy, sorted by id.
+- `8-model_state_fetch_first.py`: print the first State by id with .first(), or Nothing if empty.
