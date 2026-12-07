@@ -10,3 +10,4 @@
 - `8-model_state_fetch_first.py`: print the first State by id with .first(), or Nothing if empty.
 - `9-model_state_filter_a.py`: list states whose name contains the letter a, using filter + like.
 - `10-model_state_my_get.py`: print the id of a state by name (SQL injection free), or Not found.
+- `11-model_state_insert.py`: add the State Louisiana with session.add + commit and print its id.
