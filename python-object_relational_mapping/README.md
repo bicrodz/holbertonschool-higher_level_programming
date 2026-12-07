@@ -12,3 +12,4 @@
 - `10-model_state_my_get.py`: print the id of a state by name (SQL injection free), or Not found.
 - `11-model_state_insert.py`: add the State Louisiana with session.add + commit and print its id.
 - `12-model_state_update_id_2.py`: rename the State with id 2 to New Mexico.
+- `13-model_state_delete_a.py`: delete all states whose name contains the letter a.
