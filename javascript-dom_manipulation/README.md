@@ -6,3 +6,4 @@
 - `4-script.js`: adds a `li` element (`Item`) to the `ul.my_list` list when the element with id `add_item` is clicked. Test with `4-main.html`.
 - `5-script.js`: updates the header text to `New Header!!!` when the element with id `update_header` is clicked. Test with `5-main.html`.
 - `6-script.js`: fetches the name of the Star Wars character with id 5 using the Fetch API and displays it in the element with id `character`. Test with `6-main.html`.
+- `7-script.js`: fetches the titles of all Star Wars movies using the Fetch API and lists them in the `ul` with id `list_movies`. Test with `7-main.html`.
