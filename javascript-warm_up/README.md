@@ -9,3 +9,4 @@
 - `7-multi_c.js`: prints "C is fun" x times, where x is the first argument.
 - `7-multi_c.js`: prints "C is fun" x times, where x is the first argument.
 - `8-square.js`: prints a square of X characters of the given size.
+- `9-add.js`: prints the addition of 2 integers using an add function.
