@@ -13,3 +13,4 @@
 - `10-factorial.js`: computes and prints a factorial recursively.
 - `11-second_biggest.js`: prints the second biggest integer in the list of arguments.
 - `12-object.js`: updates an object property value from 12 to 89.
+- `13-add.js`: exports an add function that returns the addition of 2 integers.
