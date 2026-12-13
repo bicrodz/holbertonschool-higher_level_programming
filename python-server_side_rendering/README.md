@@ -1,2 +1,3 @@
 # Python - Server-Side Rendering
 - `task_00_intro.py` and `template.txt`: `generate_invitations(template, attendees)` creates `output_X.txt` invitation files from a template, with error handling and "N/A" for missing data.
+- `task_01_jinja.py` and `templates/`: Flask app (port 5000) with routes `/`, `/about` and `/contact`, rendered with Jinja templates that share `header.html` and `footer.html` through `{% include %}`.
