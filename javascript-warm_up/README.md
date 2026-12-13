@@ -6,3 +6,4 @@
 - `4-concat.js`: prints two arguments in the format "<arg1> is <arg2>".
 - `5-to_integer.js`: prints the first argument converted to an integer, or "Not a number".
 - `6-multi_languages_loop.js`: prints 3 lines about C, Python and JavaScript using an array and a loop.
+- `7-multi_c.js`: prints "C is fun" x times, where x is the first argument.
