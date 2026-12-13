@@ -5,3 +5,4 @@
 - `3-script.js`: toggles the header class between `red` and `green` when the element with id `toggle_header` is clicked. Test with `3-main.html`.
 - `4-script.js`: adds a `li` element (`Item`) to the `ul.my_list` list when the element with id `add_item` is clicked. Test with `4-main.html`.
 - `5-script.js`: updates the header text to `New Header!!!` when the element with id `update_header` is clicked. Test with `5-main.html`.
+- `6-script.js`: fetches the name of the Star Wars character with id 5 using the Fetch API and displays it in the element with id `character`. Test with `6-main.html`.
