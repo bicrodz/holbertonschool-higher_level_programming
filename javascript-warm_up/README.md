@@ -3,3 +3,4 @@
 - `1-multi_languages.js`: prints 3 lines about C, Python and JavaScript.
 - `2-arguments.js`: prints a message depending on the number of arguments passed.
 - `3-value_argument.js`: prints the first argument passed to the script.
+- `4-concat.js`: prints two arguments in the format "<arg1> is <arg2>".
