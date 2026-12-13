@@ -12,3 +12,4 @@
 - `9-add.js`: prints the addition of 2 integers using an add function.
 - `10-factorial.js`: computes and prints a factorial recursively.
 - `11-second_biggest.js`: prints the second biggest integer in the list of arguments.
+- `12-object.js`: updates an object property value from 12 to 89.
